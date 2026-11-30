@@ -274,25 +274,4 @@
 
 # 
 
-# Target passing score: 80%.
-
-# 
-
-# \## Curriculum Reference
-
-# 
-
-# This independent learning curriculum is inspired by the AlgoProfessor AI R\&D Internship roadmap and has been expanded into a 270-day structured learning program.
-
-# 
-
-# \[Original reference repository](https://github.com/sheshikala-m/algoprofessor-ai-internship)
-
-# 
-
-# \## Disclaimer
-
-# 
-
-# This repository documents my independent learning journey. Planned technologies and projects represent learning objectives rather than completed professional qualifications.
 
