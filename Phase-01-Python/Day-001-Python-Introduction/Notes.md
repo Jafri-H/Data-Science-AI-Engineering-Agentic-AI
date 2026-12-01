@@ -1,6 +1,6 @@
 # Day 001 — Python Introduction and Environment Setup
 
-Phase 1: Python Programming & Software Engineering | 3.5 hours
+Phase 1: Python Programming & Software Engineering
 
 ## 1. Python fundamentals
 Python is a high-level, general-purpose programming language. High-level means that many hardware details, such as registers and memory addresses, are abstracted. General-purpose means it supports many domains: data science, ML, deep learning, generative AI, agents, DevOps, web development, cybersecurity and data engineering.

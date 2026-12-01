@@ -1,8 +1,5 @@
 # Day 001 — Python Introduction & Environment Setup
 
-## Status
-Completed (learner-reported). Theory answers verified in the lesson chat: 50/50. Practical score self-reported: 50/50. Overall reported score: 100/100. Practical code and environment setup have not been independently reviewed.
-
 ## Learning objectives
 Understand Python, CPython bytecode, development tools, isolated environments, Jupyter kernels, basic syntax, print formatting, comments, case sensitivity and indentation.
 
